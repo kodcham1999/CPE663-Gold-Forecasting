@@ -1,5 +1,7 @@
 # Cognitive Gold Price Forecasting with News Sentiment
 
+CPE663 Cognitive Computing, Term Project. Kodchamon Srikate (69070701614).
+
 A cognitive forecasting system for world gold (XAU/USD) and the Thai 96.5% gold bar. It reads gold news with FinBERT, combines it with market and macroeconomic data in an LSTM ensemble, and explains each next-day forecast with SHAP, in US dollars and Thai baht.
 
 | Stage | Component |
@@ -15,6 +17,7 @@ A cognitive forecasting system for world gold (XAU/USD) and the Thai 96.5% gold 
 | File | Purpose |
 |---|---|
 | `main.ipynb` | Full pipeline: data, Thai price, news, features, models, monthly evaluation, SHAP, Thai comparison, window sensitivity |
+| `news_content_analysis.py` | News-topic analysis of the paper's Table VIII: `python news_content_analysis.py --data data` |
 | `download_gdelt_news.py` | Resumable GDELT headline downloader with adaptive rate limiting (standard library only) |
 | `data/` | Cached inputs used in the paper: Yahoo Finance and FRED series, `gdelt_headlines.jsonl` (365 weekly chunks), `headline_sentiment.csv` (74,296 FinBERT-scored headlines), `gdelt_tone.csv`, and `gta_thai_gold.csv` (daily Gold Traders Association price of the 96.5% bar, Oct 2019 – Nov 2026) |
 | `results/` | Tables and figures reported in the paper (`results_xau.csv`, `results_thai.csv`, `summary.csv`, `explanation.txt`, figures 01–09) |
