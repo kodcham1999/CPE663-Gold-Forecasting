@@ -1,7 +1,5 @@
 # Cognitive Gold Price Forecasting with News Sentiment
 
-CPE663 Cognitive Computing, Term Project. Kodchamon Srikate (69070701614).
-
 A cognitive forecasting system for world gold (XAU/USD) and the Thai 96.5% gold bar. It reads gold news with FinBERT, combines it with market and macroeconomic data in an LSTM ensemble, and explains each next-day forecast with SHAP, in US dollars and Thai baht.
 
 | Stage | Component |
