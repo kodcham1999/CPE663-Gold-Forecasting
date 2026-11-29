@@ -8,5 +8,4 @@ shap
 statsmodels
 yfinance
 requests
-feedparser
 jupyter
