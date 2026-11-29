@@ -1,0 +1,5 @@
+model,XAU MAE %,Thai MAE %,XAU dir. acc,Thai dir. acc
+Naive (random walk),1.192,0.876,0.544,0.498
+"ARIMA(1,1,1)",1.195,0.877,0.498,0.548
+LSTM (no sentiment),1.185,0.808,0.552,0.655
+LSTM + sentiment,1.189,0.8,0.561,0.657
